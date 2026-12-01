@@ -550,13 +550,24 @@
         "iata": "AZ",
         "icao": "AZA",
         "callsign": "ALITALIA",
+        "former": [
+            {
+                "name": "Alitalia – Linee Aeree Italiane",
+                "until": 2009
+            },
+            {
+                "name": "Alitalia – Compagnia Aerea Italiana",
+                "until": 2015
+            }
+        ],
         "country": "IT",
         "flag_carrier": true,
         "website": "https://www.alitalia.com",
         "alliance": "SkyTeam",
         "hubs": [
-            "FCO",
-            "LIN"
+            "LIN",
+            "MXP",
+            "FCO"
         ],
         "founded": 1946,
         "defunct": true,
@@ -1380,6 +1391,7 @@
         "hubs": [
             "AUH"
         ],
+        "founded": 2003,
         "branding": {
             "primary_color": "#c4921b"
         }
@@ -1621,7 +1633,7 @@
         "hubs": [
             "BAH"
         ],
-        "founded": 1950,
+        "founded": 1974,
         "branding": {
             "primary_color": "#a18f63",
             "guidelines": "https://bahrainlibrary.com/wp-content/uploads/bl/guides/gulf-air-brand-guidelines.pdf",
@@ -2183,7 +2195,7 @@
         "slug": "latam-airlines-ecuador",
         "iata": "XL",
         "icao": "LNE",
-        "callsign": "AEROLANE",
+        "callsign": "LAN ECUADOR",
         "former": [
             {
                 "name": "LAN Ecuador",
@@ -2736,6 +2748,7 @@
         "country": "QA",
         "cargo": true,
         "website": "https://www.qrcargo.com",
+        "alliance": "oneworld",
         "parent": "qatar-airways",
         "marks": "qatar-airways",
         "marks_types": [
@@ -2744,6 +2757,7 @@
         "hubs": [
             "DOH"
         ],
+        "founded": 1993,
         "branding": {
             "primary_color": "#662046"
         }
@@ -3463,7 +3477,7 @@
         "slug": "turkish-cargo",
         "iata": "TK",
         "icao": "THY",
-        "callsign": "TURKISH",
+        "callsign": "TURKAIR",
         "country": "TR",
         "cargo": true,
         "website": "https://www.turkishcargo.com",
@@ -3475,6 +3489,7 @@
         "hubs": [
             "IST"
         ],
+        "founded": 1933,
         "branding": {
             "primary_color": "#c90019"
         }
